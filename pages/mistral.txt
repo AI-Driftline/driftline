@@ -87,7 +87,6 @@ Mistral Medium 3.1
 Mistral Medium 3.5
 Mistral Moderation
 Mistral Moderation 2
-Mistral Multimodal Embed
 Mistral NeMo
 Mistral Next
 Mistral Saba
