@@ -192,21 +192,6 @@ Affected feature or endpoint
 Status
 Recommended replacement
 Notice date
-Nov 30, 2026
-/v1/prompts and reusable prompt objects
-Deprecated
-Move prompt content into your application code. Migration guide
-Jun 3, 2026
-Nov 30, 2026
-Evals dashboard, API, and graders for eval workflows
-Read-only
-Migrate to Promptfoo . For fine-tuning graders, see the fine-tuning timeline .
-Jun 3, 2026
-Nov 30, 2026
-Agent Builder
-Deprecated
-Agents SDK or ChatGPT Workspace Agents. Migration guide . ChatKit remains available.
-Jun 3, 2026
 Dec 15, 2026
 Self-serve fine-tuning job creation
 Restricted access
@@ -251,6 +236,18 @@ Shutdown date
 Affected model or feature
 Listed replacement
 Notice date
+Nov 30, 2026
+/v1/prompts and reusable prompt objects
+Move prompts into code
+Jun 3, 2026
+Nov 30, 2026
+Evals API and dashboard, Datasets, prompt optimizer, and graders for eval workflows
+Promptfoo . Fine-tuning
+Jun 3, 2026
+Nov 30, 2026
+Agent Builder
+Agents SDK or ChatGPT Workspace Agents
+Jun 3, 2026
 Oct 23, 2026
 gpt-3.5-turbo-0125 , gpt-3.5-turbo , gpt-3.5-turbo-completions
 gpt-5.6-terra

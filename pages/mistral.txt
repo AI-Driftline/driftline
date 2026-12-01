@@ -41,8 +41,9 @@ Model lifecycle policy
 Labs
 API reference
 All models
+Clipstral
 Codestral
-Codestral 25.01
+Codestral 24.05
 Codestral Embed
 Codestral Mamba 7B
 DeepSeek V4.1 Flash 1017
@@ -149,6 +150,11 @@ API
 Deprecation
 Retirement
 Alternative
+Codestral
+| 25.08 | codestral-2508 codestral-latest
+Nov 30, 2026
+Dec 31, 2026
+-
 Mistral Large 3
 | 25.12 | mistral-large-2512
 Oct 31, 2026
@@ -305,11 +311,6 @@ Mistral Small 2.0
 Nov 6, 2025
 Nov 30, 2025
 Mistral Small 4
-Codestral 25.01
-| 25.01 | codestral-2501
-Nov 6, 2025
-Nov 30, 2025
-Codestral 24.05
 Mistral Small 3.0
 | 25.01 | mistral-small-2501
 Nov 6, 2025
@@ -355,6 +356,11 @@ Codestral Mamba 7B
 Jun 6, 2025
 Jun 6, 2025
 Codestral 24.05
+Codestral 24.05
+| 24.05 | codestral-2405
+Dec 2, 2024
+Jun 16, 2025
+Codestral
 Mistral 7B 0.1
 | 0.1
 -
