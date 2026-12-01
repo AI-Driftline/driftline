@@ -7032,7 +7032,7 @@
       "name": "Mistral AI",
       "direct": true,
       "source": "https://docs.mistral.ai/models",
-      "checked": "2026-11-25",
+      "checked": "2026-12-01",
       "models": [
         {
           "id": "codestral-2405",
@@ -7045,14 +7045,13 @@
           "replacement": "codestral-2508"
         },
         {
-          "id": "codestral-2501",
-          "name": "Codestral 25.01",
+          "id": "codestral-2508",
+          "name": "Codestral",
           "maker": "mistral",
           "kind": "text",
-          "lifecycle": "Retired",
-          "deprecated": "2025-11-06",
-          "retires": "2025-11-30",
-          "replacement": "codestral-2508"
+          "lifecycle": "Deprecated",
+          "deprecated": "2026-11-30",
+          "retires": "2026-12-31"
         },
         {
           "id": "devstral-2512",
