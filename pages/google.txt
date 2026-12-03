@@ -23,11 +23,33 @@ shutdown date to users with advance notice to ensure a smooth transition to a
 replacement model.
 {% /callout %}
 ## Gemini 4 models {% id="gemini-4-models" %}
+{% callout type="caution" %}
+`gemini-4-argon` is deprecated. Effective December 15, 2026, it will no longer
+be available to select in Google AI Studio. API requests to `gemini-4-argon`
+will automatically route to [`gemini-4-carbon`](/docs/models/gemini-4-carbon) at
+[Gemini 4 Carbon rates](/docs/pricing#gemini-4-carbon). Update your model string
+to `gemini-4-carbon`, or use [`gemini-4-neon`](/docs/models/gemini-4-neon) for
+faster responses. Review the
+[Gemini 4 Carbon migration guide](/docs/whats-new-gemini-4-carbon#migrate-from-gemini-4-argon)
+or the
+[Gemini 4 Neon migration guide](/docs/whats-new-gemini-4-neon#migrate-from-gemini-4)
+before December 15, 2026.
+{% /callout %}
 {% table %}
 * Model
 * Release date
 * Shutdown date
 * Recommended replacement
+---
+* `gemini-4-live`
+* December 2, 2026
+* No shutdown date announced
+*
+---
+* `gemini-4-live-translate`
+* December 2, 2026
+* No shutdown date announced
+*
 ---
 * `gemini-4-neon`
 * November 18, 2026
@@ -46,8 +68,8 @@ replacement model.
 ---
 * `gemini-4-argon`
 * October 13, 2026
-* No shutdown date announced
-*
+* December 15, 2026
+* `gemini-4-carbon` (`gemini-4-argon` is deprecated. Effective December 15, 2026, API requests will automatically route to `gemini-4-carbon`. Consider `gemini-4-neon` for faster responses.)
 {% /table %}
 ## Gemini 3 models {% id="gemini-3-models" %}
 {% table %}
@@ -69,12 +91,12 @@ replacement model.
 * `gemini-3.8-live`
 * September 15, 2026
 * No shutdown date announced
-*
+* `gemini-4-live`
 ---
 * `gemini-3.8-live-extended-thinking`
 * September 15, 2026
 * No shutdown date announced
-*
+* `gemini-4-live`
 ---
 * `gemini-3.8-flash`
 * September 2, 2026
@@ -282,15 +304,25 @@ until further notice.
 * Shutdown date
 * Recommended replacement
 ---
+* `gemini-4-live`
+* December 2, 2026
+* No shutdown date announced
+*
+---
+* `gemini-4-live-translate`
+* December 2, 2026
+* No shutdown date announced
+*
+---
 * `gemini-3.8-live`
 * September 15, 2026
 * No shutdown date announced
-*
+* `gemini-4-live`
 ---
 * `gemini-3.8-live-extended-thinking`
 * September 15, 2026
 * No shutdown date announced
-*
+* `gemini-4-live`
 ---
 * `gemini-3.5-transcribe-live`
 * August 2026
@@ -307,17 +339,17 @@ until further notice.
 * `gemini-3.5-live-translate-preview`
 * June 2026
 * No shutdown date announced
-*
+* `gemini-4-live-translate`
 ---
 * `gemini-3.1-flash-live-preview`
 * March 11, 2026
 * No shutdown date announced
-* `gemini-3.8-live`
+* `gemini-4-live`
 ---
 * `gemini-2.5-flash-native-audio-preview-12-2025`
 * December 12, 2025
 * March 31, 2027
-* `gemini-3.8-live`
+* `gemini-4-live`
 {% /table %}
 ### Deprecated models {% id="live-api-deprecated-models" %}
 {% table %}
@@ -329,12 +361,12 @@ until further notice.
 * `gemini-live-2.5-flash-preview`
 * June 17, 2025
 * December 9, 2025
-* `gemini-3.8-live`
+* `gemini-4-live`
 ---
 * `gemini-2.0-flash-live-001`
 * April 9, 2025
 * December 9, 2025
-* `gemini-3.8-live`
+* `gemini-4-live`
 {% /table %}
 ## Audio models {% id="audio-models" %}
 {% table %}
