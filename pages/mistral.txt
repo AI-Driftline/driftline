@@ -129,21 +129,149 @@ Models
 A list of all our available models, helping you explore their capabilities, performance, trade-offs, and more.
 Featured models
 Compare our models
+DeepSeek V4.1 Flash 1017
+DeepSeek V4.1 Flash 1017
+v 4.1-flash-1017
+A third-party open weight model from DeepSeek with text and image inputs and a 1M-token context window, optimized for long-context coding and agentic workflows.
+GLM 5.3 Flash
+GLM 5.3 Flash
+v 5.3-flash
+A third-party multimodal model from Z.ai with a 1M-token context window, optimized for agentic workflows and visual coding.
+Voxtral Mini Transcribe 3
+Voxtral Mini Transcribe 3
+v 3.0
+State-of-the-art low-latency speech transcription and diarization.
+Voxtral Mini TTS 3
+Voxtral Mini TTS 3
+v 3.0
+State-of-the-art TTS with zero-shot and professional voice cloning, 35+ languages and 50+ dialects, and streaming.
+Mistral Large 4
+Mistral Large 4
+v 26.10
+Our most capable model for agentic coding and cybersecurity.
+GLM 5.3
+GLM 5.3
+v 5.3
+A third-party open weight text model from Z.ai with a 1M-token context window.
+OCR 4.1
+OCR 4.1
+v 4.1
+The world’s best document extraction and understanding model.
+Mistral Small 4
+Mistral Small 4
+v 26.03
+Hybrid model unifying instruct, reasoning, and coding in a single efficient model.
 Generalist models
 Text and multimodal models for broad reasoning, coding, tool use, and agentic tasks.
+GLM-5.4
+GLM-5.4
+GLM-5.4 is the first model built on Z.ai's Loop Transformer architecture, which adds reasoning depth without adding parameters. GLM 5.4 also takes images, so your agents can work from UI screenshots and architecture diagrams.
+Clipstral
+Clipstral
+Open-weight embeddings for images, videos, and multilingual text in one shared space.
+GLM 5.3 Flash
+GLM 5.3 Flash
+A third-party multimodal model from Z.ai with a 1M-token context window, optimized for agentic workflows and visual coding.
+DeepSeek V4.1 Flash 1017
+DeepSeek V4.1 Flash 1017
+A third-party open weight model from DeepSeek with text and image inputs and a 1M-token context window, optimized for long-context coding and agentic workflows.
+GLM 5.3
+GLM 5.3
+A third-party open weight text model from Z.ai with a 1M-token context window.
+Mistral Small 4
+Mistral Small 4
+Hybrid model unifying instruct, reasoning, and coding in a single efficient model.
+Mistral Large 4
+Mistral Large 4
+Our most capable model for agentic coding and cybersecurity.
+Ministral 3 (14B)
+Ministral 3 (14B)
+A powerful model offering best-in-class text and vision capabilities.
+Ministral 3 (8B)
+Ministral 3 (8B)
+A powerful and efficient model offering best-in-class text and vision capabilities.
+Ministral 3 (3B)
+Ministral 3 (3B)
+A tiny and efficient model offering best-in-class text and vision capabilities.
+Mistral Next
+Mistral Next
+A prototype model, designed to be brief and concise.
+Timestral
+Timestral
+Mistral's time-series foundation models. State-of-the-art probabilistic forecasts, 5M–209M params, runs on CPU.
+Ministral 3
+Ministral 3
+Cascade Distillation for compact models; base, instruct and reasoning variants with image understanding.
+Mistral 7B
+Mistral 7B
+A 7B transformer model, fast-deployed and easily customisable.
+Magistral Small
+Magistral Small
+Thinking model excelling in domain-specific, transparent, and multilingual reasoning.
+Magistral Medium
+Magistral Medium
+Thinking model excelling in domain-specific, transparent, and multilingual reasoning.
 OCR models
 Models for document understanding, text extraction, and structured OCR outputs.
+OCR 4.1
+OCR 4.1
+The world’s best document extraction and understanding model.
+OCR 3
+OCR 3
+Our OCR service powering our Document AI stack. OCR 4 is available as the newer model. OCR 3 remains available for existing integrations and production workloads.
 Audio models
 Models for speech transcription, realtime transcription, and speech generation.
+Voxtral Mini Transcribe 3
+Voxtral Mini Transcribe 3
+State-of-the-art low-latency speech transcription and diarization.
+Voxtral Mini Transcribe Realtime 3
+Voxtral Mini Transcribe Realtime 3
+Realtime transcription model for agentic use-cases with configurable latency and turn detection.
+Voxtral Small Transcribe 3
+Voxtral Small Transcribe 3
+Flagship transcription and diarization model with SOTA accuracy.
+Voxtral Mini TTS 3
+Voxtral Mini TTS 3
+State-of-the-art TTS with zero-shot and professional voice cloning, 35+ languages and 50+ dialects, and streaming.
+Voxtral Small
+Voxtral Small
+Our first model with audio input capabilities for instruct use cases.
 Code models
 Specialized models for code generation, completion, and software engineering agents.
 Embedding models
 Models that turn text or code into vectors for retrieval and similarity search.
+Codestral Embed
+Codestral Embed
+Our state-of-the-art semantic for extracting representation of code extracts
+Mistral Embed
+Mistral Embed
+A general-purpose text embedding model for retrieval and similarity search.
 Moderation and safety models
 Models for safety filtering, moderation, and policy checks.
+Mistral Moderation 2
+Mistral Moderation 2
+Our latest moderation model with 128k context window and jailbreaking detection.
+Shieldstral
+Shieldstral
+Compact multimodal moderation model for text and image safety classification.
 Time series models
 Models for zero-shot time series forecasting with covariate support and probabilistic outputs.
+Timestral 1.0 209M
+Timestral 1.0 209M
+A time series foundation model for zero-shot forecasting with covariate support and probabilistic outputs.
+Timestral 1.0 123M
+Timestral 1.0 123M
+A time series foundation model for zero-shot forecasting with covariate support and probabilistic outputs.
+Timestral 1.0 28M
+Timestral 1.0 28M
+A time series foundation model for zero-shot forecasting with covariate support and probabilistic outputs.
+Timestral 1.0 5M
+Timestral 1.0 5M
+A time series foundation model for zero-shot forecasting with covariate support and probabilistic outputs.
 Other specialist
+Mathstral 7B
+Mathstral 7B
+A math dedicated model for research purposes.
 Deprecated & retired models
 Older models that have been deprecated or retired.
 Model
