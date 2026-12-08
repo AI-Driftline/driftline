@@ -3,14 +3,14 @@ Source: https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/mo
 Home
 Documentation
 AI and ML
-Gemini Enterprise Agent Platform
+Gemini platform
 Models
 Model versions and lifecycle
 Stay organized with collections
 Save and categorize content based on your preferences.
 This document defines key terms related to the lifecycle stages and important
 dates for generally available Gemini and embedding models that are
-available on Google Cloud Gemini Enterprise Agent Platform. It also gives you the recommended
+available on the Gemini platform. It also gives you the recommended
 upgrades for the models and points you to available migration paths.
 Latest available models
 The following tables list the generally available (GA) models and their
@@ -301,4 +301,4 @@ Resource
 Deployment and endpoint locations
 Learn about deployment and endpoint locations for models in Agent Platform.
 Except as otherwise noted, the content of this page is licensed under the Creative Commons Attribution 4.0 License , and code samples are licensed under the Apache 2.0 License . For details, see the Google Developers Site Policies . Java is a registered trademark of Oracle and/or its affiliates.
-Last updated 2026-12-05 UTC.
+Last updated 2026-12-07 UTC.
