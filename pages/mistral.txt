@@ -45,8 +45,10 @@ All models
 Clipstral
 Codestral
 Codestral 24.05
+Codestral 25.01
 Codestral Embed
 Codestral Mamba 7B
+Crashstral
 DeepSeek V4.1 Flash 1017
 Devstral 2
 Devstral Medium 1.0
@@ -196,6 +198,9 @@ A tiny and efficient model offering best-in-class text and vision capabilities.
 Mistral Next
 Mistral Next
 A prototype model, designed to be brief and concise.
+Crashstral
+Crashstral
+Mistral Crash Dynamics (Crashtral) is a 1.5-billion-parameter physics foundation model that predicts full-vehicle frontal crash behaviour from finite-element meshes. It produces node displacement, von Mises stress and plastic strain predictions to help engineers explore and compare vehicle designs faster. Crashtral complements validated simulation and physical testing; it is not intended for certification or homologation.
 Timestral
 Timestral
 Mistral's time-series foundation models. State-of-the-art probabilistic forecasts, 5M–209M params, runs on CPU.
@@ -441,6 +446,11 @@ Mistral Small 2.0
 Nov 6, 2025
 Nov 30, 2025
 Mistral Small 4
+Codestral 25.01
+| 25.01 | codestral-2501
+Nov 6, 2025
+Nov 30, 2025
+Codestral
 Mistral Small 3.0
 | 25.01 | mistral-small-2501
 Nov 6, 2025
