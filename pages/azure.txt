@@ -60,32 +60,32 @@ gpt-4o-mini-transcribe
 2025-03-20
 GA
 2027-01-20
-—
+gpt-live-transcribe, gpt-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5
 gpt-4o-mini-transcribe
 2025-12-15
 GA
 2027-06-15
-—
+gpt-transcribe, gpt-live-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5
 gpt-4o-mini-tts
 2025-03-20
 Preview
 2027-01-20
-—
+Azure Text to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 , MAI-Voice-2.1-Flash 8
 gpt-4o-mini-tts
 2025-12-15
 GA
 2027-06-15
-—
+Azure Text to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 , MAI-Voice-2.1-Flash 8
 gpt-4o-transcribe
 2025-03-20
 GA
 2027-02-26
-—
+gpt-transcribe, gpt-live-transcribe, Azure LLM Speech 5 , MAI-Transcribe-2.5 5
 gpt-4o-transcribe-diarize
 2025-10-15
 GA
 2027-04-15
-—
+Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5 (with diarization enabled)
 gpt-5
 2025-08-07
 GA
@@ -215,7 +215,7 @@ gpt-audio
 2025-08-28
 GA
 2027-03-02
-—
+gpt-audio-1.5
 gpt-audio-1.5
 2026-02-23
 GA
@@ -225,12 +225,12 @@ gpt-audio-mini
 2025-10-06
 GA
 2027-04-06
-—
+gpt-audio-1.5
 gpt-audio-mini
 2025-12-15
 GA
 2027-06-15
-—
+gpt-audio-1.5
 gpt-chat-latest
 2026-05-05
 Preview
@@ -290,7 +290,7 @@ gpt-live-1
 2026-09-10
 GA
 2027-09-10
-—
+gpt-live-1.1
 gpt-live-transcribe
 2026-07-28
 GA
@@ -300,12 +300,12 @@ gpt-realtime
 2025-08-28
 GA
 2027-03-02
-—
+gpt-realtime-2.1
 gpt-realtime-1.5
 2026-02-23
 GA
 2027-08-24
-—
+gpt-realtime-2.1
 gpt-realtime-2
 2026-05-06
 Preview
@@ -325,12 +325,12 @@ gpt-realtime-mini
 2025-10-06
 GA
 2027-04-06
-—
+gpt-realtime-2.1-mini
 gpt-realtime-mini
 2025-12-15
 GA
 2027-06-15
-—
+gpt-realtime-2.1-mini
 gpt-realtime-translate
 2026-05-06
 GA
@@ -404,18 +404,19 @@ GA
 tts
 001
 Preview
-2026-12-15
-—
+2027-01-20
+Azure Text to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 , MAI-Voice-2.1-Flash 8
 tts-hd
 001
 GA
-2026-12-15
-—
+2027-01-20
+Azure Text to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 , MAI-Voice-2.1-Flash 8
 whisper
 001
 GA
-2026-12-15
-—
+2027-02-26
+Transcription: gpt-transcribe, gpt-live-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5
+Translation: gpt-realtime-translate or Azure LLM Speech 5
 2 All active customer-facing base-model inference offers for gpt-4o version 2024-05-13 in Azure public cloud retire on January 14, 2027, in all applicable regions. These offers include Global Standard, Data Zone Standard, Regional Provisioned, Global Provisioned, Data Zone Provisioned, and Global Batch. Regional Standard deployments retired on March 31, 2026; that date is unchanged.
 Global Standard and Data Zone Standard deployments of gpt-4o version 2024-05-13 automatically upgrade to gpt-5.1 version 2025-11-13 at retirement. Provisioned deployments aren't automatically upgraded; create replacement deployments and move your traffic before retirement.
 3 April 14, 2027 applies to all active customer-facing base-model inference offers in all applicable regions in Azure public cloud for gpt-4o versions 2024-08-06 and 2024-11-20, gpt-4o-mini version 2024-07-18, and gpt-4.1-mini version 2025-04-14. Already-retired Regional Standard deployments remain retired. For fine-tuning training and deployment retirement dates, see the separate schedules below.
@@ -425,6 +426,10 @@ EU Data Zone Batch : gpt-4.1 or gpt-4.1-mini (2025-04-14).
 Regional Standard : gpt-5.1 (2025-11-13), where available.
 Global Provisioned and Regional Provisioned : Check availability for your region.
 For current availability, see Standard , Provisioned , and Batch region availability.
+5 See Azure Speech to text .
+6 See Azure Text to speech .
+7 See High-definition voices in Azure Speech .
+8 See MAI-Voice in Azure Speech .
 Fine-tuned models
 Fine-tuned models retire in two phases: training and deployment .
 Unless explicitly stated, training retires no earlier than the base model retirement date.
@@ -1026,4 +1031,4 @@ Need help with this topic?
 Want to try using Ask Learn to clarify or guide you through this topic?
 Additional resources
 Last updated on
-2026-11-18
+2026-11-24
