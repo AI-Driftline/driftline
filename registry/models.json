@@ -4065,7 +4065,7 @@
     "azure": {
       "name": "Azure",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-      "checked": "2026-12-08",
+      "checked": "2026-12-10",
       "models": [
         {
           "id": "claude-fable-5",
@@ -5386,10 +5386,12 @@
             {
               "version": "2025-08-28",
               "lifecycle": "GA",
-              "retires": "2027-03-02"
+              "retires": "2027-03-02",
+              "replacement": "gpt-audio-1.5"
             }
           ],
-          "retires": "2027-03-02"
+          "retires": "2027-03-02",
+          "replacement": "gpt-audio-1.5"
         },
         {
           "id": "gpt-audio-1.5",
@@ -5414,15 +5416,18 @@
             {
               "version": "2025-10-06",
               "lifecycle": "GA",
-              "retires": "2027-04-06"
+              "retires": "2027-04-06",
+              "replacement": "gpt-audio-1.5"
             },
             {
               "version": "2025-12-15",
               "lifecycle": "GA",
-              "retires": "2027-06-15"
+              "retires": "2027-06-15",
+              "replacement": "gpt-audio-1.5"
             }
           ],
-          "retires": "2027-04-06"
+          "retires": "2027-04-06",
+          "replacement": "gpt-audio-1.5"
         },
         {
           "id": "gpt-chat-latest",
@@ -5551,10 +5556,12 @@
             {
               "version": "2026-09-10",
               "lifecycle": "GA",
-              "retires": "2027-09-10"
+              "retires": "2027-09-10",
+              "replacement": "gpt-live-1.1"
             }
           ],
-          "retires": "2027-09-10"
+          "retires": "2027-09-10",
+          "replacement": "gpt-live-1.1"
         },
         {
           "id": "gpt-live-transcribe",
@@ -5593,10 +5600,12 @@
             {
               "version": "2025-08-28",
               "lifecycle": "GA",
-              "retires": "2027-03-02"
+              "retires": "2027-03-02",
+              "replacement": "gpt-realtime-2.1"
             }
           ],
-          "retires": "2027-03-02"
+          "retires": "2027-03-02",
+          "replacement": "gpt-realtime-2.1"
         },
         {
           "id": "gpt-realtime-1.5",
@@ -5607,10 +5616,12 @@
             {
               "version": "2026-02-23",
               "lifecycle": "GA",
-              "retires": "2027-08-24"
+              "retires": "2027-08-24",
+              "replacement": "gpt-realtime-2.1"
             }
           ],
-          "retires": "2027-08-24"
+          "retires": "2027-08-24",
+          "replacement": "gpt-realtime-2.1"
         },
         {
           "id": "gpt-realtime-2",
@@ -5665,15 +5676,18 @@
             {
               "version": "2025-10-06",
               "lifecycle": "GA",
-              "retires": "2027-04-06"
+              "retires": "2027-04-06",
+              "replacement": "gpt-realtime-2.1-mini"
             },
             {
               "version": "2025-12-15",
               "lifecycle": "GA",
-              "retires": "2027-06-15"
+              "retires": "2027-06-15",
+              "replacement": "gpt-realtime-2.1-mini"
             }
           ],
-          "retires": "2027-04-06"
+          "retires": "2027-04-06",
+          "replacement": "gpt-realtime-2.1-mini"
         },
         {
           "id": "gpt-realtime-translate",
@@ -6726,10 +6740,10 @@
             {
               "version": "001",
               "lifecycle": "Preview",
-              "retires": "2026-12-15"
+              "retires": "2027-01-20"
             }
           ],
-          "retires": "2026-12-15"
+          "retires": "2027-01-20"
         },
         {
           "id": "tts-hd",
@@ -6740,10 +6754,10 @@
             {
               "version": "001",
               "lifecycle": "GA",
-              "retires": "2026-12-15"
+              "retires": "2027-01-20"
             }
           ],
-          "retires": "2026-12-15"
+          "retires": "2027-01-20"
         },
         {
           "id": "whisper",
@@ -6754,10 +6768,10 @@
             {
               "version": "001",
               "lifecycle": "GA",
-              "retires": "2026-12-15"
+              "retires": "2027-02-26"
             }
           ],
-          "retires": "2026-12-15"
+          "retires": "2027-02-26"
         }
       ]
     },
