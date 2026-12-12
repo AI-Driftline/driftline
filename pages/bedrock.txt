@@ -331,6 +331,118 @@ ap-northeast-1, ap-south-1, ap-southeast-2, ap-southeast-3, eu-north-1, eu-west-
 September 30, 2026
 March 30, 2027
 To be announced
+Stability AI
+Stable Diffusion 3.5 Large
+stability.sd3-5-large-v1:0
+us-west-2
+November 9, 2026
+May 9, 2027
+To be announced
+Stability AI
+Stable Image Conservative Upscale
+stability.stable-conservative-upscale-v1:0
+us-east-1, us-east-2, us-west-2
+November 9, 2026
+May 9, 2027
+To be announced
+Stability AI
+Stable Image Control Sketch
+stability.stable-image-control-sketch-v1:0
+us-east-1, us-east-2, us-west-2
+November 9, 2026
+May 9, 2027
+To be announced
+Stability AI
+Stable Image Control Structure
+stability.stable-image-control-structure-v1:0
+us-east-1, us-east-2, us-west-2
+November 9, 2026
+May 9, 2027
+To be announced
+Stability AI
+Stable Image Core 1.0
+stability.stable-image-core-v1:1
+us-west-2
+November 9, 2026
+May 9, 2027
+To be announced
+Stability AI
+Stable Image Creative Upscale
+stability.stable-creative-upscale-v1:0
+us-east-1, us-east-2, us-west-2
+November 9, 2026
+May 9, 2027
+To be announced
+Stability AI
+Stable Image Erase Object
+stability.stable-image-erase-object-v1:0
+us-east-1, us-east-2, us-west-2
+November 9, 2026
+May 9, 2027
+To be announced
+Stability AI
+Stable Image Fast Upscale
+stability.stable-fast-upscale-v1:0
+us-east-1, us-east-2, us-west-2
+November 9, 2026
+May 9, 2027
+To be announced
+Stability AI
+Stable Image Inpaint
+stability.stable-image-inpaint-v1:0
+us-east-1, us-east-2, us-west-2
+November 9, 2026
+May 9, 2027
+To be announced
+Stability AI
+Stable Image Outpaint
+stability.stable-outpaint-v1:0
+us-east-1, us-east-2, us-west-2
+November 9, 2026
+May 9, 2027
+To be announced
+Stability AI
+Stable Image Remove Background
+stability.stable-image-remove-background-v1:0
+us-east-1, us-east-2, us-west-2
+November 9, 2026
+May 9, 2027
+To be announced
+Stability AI
+Stable Image Search and Recolor
+stability.stable-image-search-recolor-v1:0
+us-east-1, us-east-2, us-west-2
+November 9, 2026
+May 9, 2027
+To be announced
+Stability AI
+Stable Image Search and Replace
+stability.stable-image-search-replace-v1:0
+us-east-1, us-east-2, us-west-2
+November 9, 2026
+May 9, 2027
+To be announced
+Stability AI
+Stable Image Style Guide
+stability.stable-image-style-guide-v1:0
+us-east-1, us-east-2, us-west-2
+November 9, 2026
+May 9, 2027
+To be announced
+Stability AI
+Stable Image Style Transfer
+stability.stable-style-transfer-v1:0
+us-east-1, us-east-2, us-west-2
+November 9, 2026
+May 9, 2027
+To be announced
+Stability AI
+Stable Image Ultra 1.0
+stability.stable-image-ultra-v1:1
+us-west-2
+November 9, 2026
+May 9, 2027
+To be announced
 TwelveLabs
 Marengo Embed v2.7
 twelvelabs.marengo-embed-2-7-v1:0

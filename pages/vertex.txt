@@ -61,6 +61,9 @@ gemini-live-2.5-flash-native-audio
 December 12, 2025
 December 13, 2026
 gemini-3.8-live
+gemini-4-live-translate
+December 2, 2026
+December 2, 2027 or later
 Gemini image models
 Model ID
 Release date
@@ -304,4 +307,4 @@ Resource
 Deployment and endpoint locations
 Learn about deployment and endpoint locations for models in Agent Platform.
 Except as otherwise noted, the content of this page is licensed under the Creative Commons Attribution 4.0 License , and code samples are licensed under the Apache 2.0 License . For details, see the Google Developers Site Policies . Java is a registered trademark of Oracle and/or its affiliates.
-Last updated 2026-12-10 UTC.
+Last updated 2026-12-11 UTC.
