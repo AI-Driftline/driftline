@@ -1726,37 +1726,31 @@ Recommended replacement
 <tbody>
 <tr>
 <th>
-`lyria-3.5`
+[`lyria-4`](/docs/models/lyria-4)
 </th>
 <th>
-September 3, 2026
+December 15, 2026
 </th>
 <th>
 No shutdown date announced
 </th>
 <th></th>
 </tr>
+<tr>
+<td>
+`lyria-3.5`
+</td>
+<td>
+September 3, 2026
+</td>
+<td>
+No shutdown date announced
+</td>
+<td></td>
+</tr>
 </tbody>
 </table>
 ### Preview models {#lyria-preview-models}
-> **Caution:**
->
-> `lyria-realtime-exp` is deprecated and will shut down on December 15, 2026.
-> Starting on that date, it will no longer be available in the Gemini API or
-> Google AI Studio. API requests won't automatically reroute. Live Music sessions
-> will fail with WebSocket close errors, and REST calls to `lyria-realtime-exp`
-> will return HTTP `4xx` errors.
->
-> `lyria-realtime-exp` is the only model on the
-> [Live Music API](/api-reference/live-music) (`BidiGenerateMusic` endpoint).
-> Real-time streaming music generation and the Google GenAI SDK
-> `live.music.connect` methods will retire on the same date.
->
-> Remove or disable Live Music API and `live.music.connect` calls before December
-> 15, 2026. For non-real-time music generation, use the
-> [`lyria-3.5`](/docs/models/lyria-3.5) or
-> [`lyria-3-clip-preview`](/docs/models/lyria-3-clip-preview) models. See
-> [Generate music with Lyria 3.5](/docs/music-generation).
 <table>
 <thead>
 <tr>
@@ -1801,19 +1795,40 @@ No shutdown date announced
 `lyria-3.5`
 </td>
 </tr>
+</tbody>
+</table>
+### Deprecated models {#lyria-deprecated-models}
+<table>
+<thead>
 <tr>
-<td>
+<th>
+Model
+</th>
+<th>
+Release date
+</th>
+<th>
+Shutdown date
+</th>
+<th>
+Recommended replacement
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>
 `lyria-realtime-exp`
-</td>
-<td>
+</th>
+<th>
 May 20, 2025
-</td>
-<td>
+</th>
+<th>
 December 15, 2026
-</td>
-<td>
-None (`lyria-realtime-exp` and the Live Music API `BidiGenerateMusic` endpoint will shut down on December 15, 2026, with no automatic rerouting. For non-real-time music generation, see [`lyria-3.5`](/docs/models/lyria-3.5) and [`lyria-3-clip-preview`](/docs/models/lyria-3-clip-preview).)
-</td>
+</th>
+<th>
+None (`lyria-realtime-exp` and the [Live Music API](/api-reference/live-music) `BidiGenerateMusic` endpoint were shut down on December 15, 2026, with no automatic rerouting. For non-real-time music generation, see [`lyria-4`](/docs/models/lyria-4), [`lyria-3.5`](/docs/models/lyria-3.5), and [`lyria-3-clip-preview`](/docs/models/lyria-3-clip-preview).)
+</th>
 </tr>
 </tbody>
 </table>
@@ -1933,15 +1948,27 @@ Recommended replacement
 <tbody>
 <tr>
 <th>
-[`gemini-decision-1`](/docs/models/gemini-decision-1)
+[`gemini-decision-2`](/docs/models/gemini-decision-2)
 </th>
 <th>
-November 11, 2026
+December 15, 2026
 </th>
 <th>
 No shutdown date announced
 </th>
 <th></th>
+</tr>
+<tr>
+<td>
+[`gemini-decision-1`](/docs/models/gemini-decision-1)
+</td>
+<td>
+November 11, 2026
+</td>
+<td>
+No shutdown date announced
+</td>
+<td></td>
 </tr>
 </tbody>
 </table>

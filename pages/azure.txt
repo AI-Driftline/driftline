@@ -1,5 +1,6 @@
 Source: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
 
+Documentation index: https://learn.microsoft.com/llms.txt
 Read in English
 Edit
 Note
