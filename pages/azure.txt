@@ -287,11 +287,6 @@ gpt-image-2.5-sunburst
 GA
 2027-09-09
 —
-gpt-live-1
-2026-09-10
-GA
-2027-09-10
-gpt-live-1.1
 gpt-live-transcribe
 2026-07-28
 GA
