@@ -4065,7 +4065,7 @@
     "azure": {
       "name": "Azure",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-      "checked": "2026-12-10",
+      "checked": "2026-12-16",
       "models": [
         {
           "id": "claude-fable-5",
@@ -5546,22 +5546,6 @@
             }
           ],
           "retires": "2027-09-09"
-        },
-        {
-          "id": "gpt-live-1",
-          "name": "gpt-live-1",
-          "maker": "openai",
-          "kind": "text",
-          "versions": [
-            {
-              "version": "2026-09-10",
-              "lifecycle": "GA",
-              "retires": "2027-09-10",
-              "replacement": "gpt-live-1.1"
-            }
-          ],
-          "retires": "2027-09-10",
-          "replacement": "gpt-live-1.1"
         },
         {
           "id": "gpt-live-transcribe",
