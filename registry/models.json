@@ -4065,7 +4065,7 @@
     "azure": {
       "name": "Azure",
       "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
-      "checked": "2026-12-18",
+      "checked": "2026-12-19",
       "models": [
         {
           "id": "claude-fable-5",
@@ -4854,14 +4854,12 @@
             {
               "version": "2024-08-06",
               "lifecycle": "Deprecated",
-              "retires": "2027-04-14",
-              "replacement": "gpt-5.1"
+              "retires": "2027-04-14"
             },
             {
               "version": "2024-11-20",
               "lifecycle": "Legacy",
-              "retires": "2027-04-14",
-              "replacement": "gpt-5.1"
+              "retires": "2027-04-14"
             }
           ],
           "retires": "2027-01-14",
@@ -5486,10 +5484,12 @@
             {
               "version": "2025-10-06",
               "lifecycle": "GA",
-              "retires": "2027-03-01"
+              "retires": "2027-03-01",
+              "replacement": "gpt-image-2.6-flare"
             }
           ],
-          "retires": "2027-03-01"
+          "retires": "2027-03-01",
+          "replacement": "gpt-image-2.6-flare"
         },
         {
           "id": "gpt-image-1.5",
@@ -5500,10 +5500,12 @@
             {
               "version": "2025-12-16",
               "lifecycle": "GA",
-              "retires": "2027-03-01"
+              "retires": "2027-03-01",
+              "replacement": "gpt-image-2.6-flare"
             }
           ],
-          "retires": "2027-03-01"
+          "retires": "2027-03-01",
+          "replacement": "gpt-image-2.6-flare"
         },
         {
           "id": "gpt-image-2",
@@ -5546,6 +5548,34 @@
             }
           ],
           "retires": "2027-09-09"
+        },
+        {
+          "id": "gpt-image-2.6-flare",
+          "name": "gpt-image-2.6-flare",
+          "maker": "openai",
+          "kind": "image",
+          "versions": [
+            {
+              "version": "2026-11-04",
+              "lifecycle": "GA",
+              "retires": "2027-11-04"
+            }
+          ],
+          "retires": "2027-11-04"
+        },
+        {
+          "id": "gpt-image-2.6-sunburst",
+          "name": "gpt-image-2.6-sunburst",
+          "maker": "openai",
+          "kind": "image",
+          "versions": [
+            {
+              "version": "2026-11-04",
+              "lifecycle": "GA",
+              "retires": "2027-11-04"
+            }
+          ],
+          "retires": "2027-11-04"
         },
         {
           "id": "gpt-live-transcribe",
