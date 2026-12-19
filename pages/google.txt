@@ -28,13 +28,13 @@ and **Deprecated agents** sections.
 > Studio. Effective December 15, 2026, API requests to `gemini-4-argon` from
 > existing projects automatically route to
 > [`gemini-4-carbon`](/docs/models/gemini-4-carbon) at
-> [Gemini 4 Carbon rates](/docs/pricing#gemini-4-carbon). New projects cannot
+> [Gemini Carbon rates](/docs/pricing#gemini-4-carbon). New projects cannot
 > call `gemini-4-argon`. Update your model string to `gemini-4-carbon`, or
 > use [`gemini-4-neon`](/docs/models/gemini-4-neon) for faster responses. Review
 > the
-> [Gemini 4 Carbon migration guide](/docs/whats-new-gemini-4-carbon#migrate-from-gemini-4-argon)
+> [Gemini Carbon migration guide](/docs/whats-new-gemini-4-carbon#migrate-from-gemini-4-argon)
 > or the
-> [Gemini 4 Neon migration guide](/docs/whats-new-gemini-4-neon#migrate-from-gemini-4).
+> [Gemini Neon migration guide](/docs/whats-new-gemini-4-neon#migrate-from-gemini-4).
 <table>
 <thead>
 <tr>
