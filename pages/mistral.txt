@@ -12,6 +12,7 @@ Find the closest text with embeddings
 Run a batch job
 Models
 Compare models
+Features and specs
 Generate
 Conversations
 Overview
@@ -71,6 +72,14 @@ Models
 A list of all our available models, helping you explore their capabilities, performance, trade-offs, and more.
 Featured models
 Compare our models
+Voxtral Mini TTS 3.1
+Voxtral Mini TTS 3.1
+v 3.1
+Expressive text-to-speech with voice cloning, voice localization, 39 languages, 50+ dialects, and realtime streaming.
+Voxtral Mini Transcribe 3.1
+Voxtral Mini Transcribe 3.1
+v 3.1
+Fast, cost-effective speech transcription and diarization across 50+ languages.
 Mistral 5 Nano
 Mistral 5 Nano
 v 5.0
@@ -87,14 +96,6 @@ GLM 5.3 Flash
 GLM 5.3 Flash
 v 5.3-flash
 A third-party multimodal model from Z.ai with a 1M-token context window, optimized for agentic workflows and visual coding.
-Voxtral Mini Transcribe 3
-Voxtral Mini Transcribe 3
-v 3.0
-State-of-the-art low-latency speech transcription and diarization.
-Voxtral Mini TTS 3
-Voxtral Mini TTS 3
-v 3.0
-State-of-the-art TTS with zero-shot and professional voice cloning, 35+ languages and 50+ dialects, and streaming.
 Mistral Large 4
 Mistral Large 4
 v 26.10
@@ -180,15 +181,27 @@ OCR 3
 Our OCR service powering our Document AI stack. OCR 4 is available as the newer model. OCR 3 remains available for existing integrations and production workloads.
 Audio models
 Models for speech transcription, realtime transcription, and speech generation.
+Voxtral Mini Transcribe 3.1
+Voxtral Mini Transcribe 3.1
+Fast, cost-effective speech transcription and diarization across 50+ languages.
 Voxtral Mini Transcribe 3
 Voxtral Mini Transcribe 3
 State-of-the-art low-latency speech transcription and diarization.
+Voxtral Mini Transcribe Realtime 3.1
+Voxtral Mini Transcribe Realtime 3.1
+Realtime streaming transcription for voice agents with configurable latency, turn detection, and on-demand flush.
 Voxtral Mini Transcribe Realtime 3
 Voxtral Mini Transcribe Realtime 3
 Realtime transcription model for agentic use-cases with configurable latency and turn detection.
+Voxtral Small Transcribe 3.1
+Voxtral Small Transcribe 3.1
+Flagship transcription and diarization model with SOTA accuracy across 50+ languages.
 Voxtral Small Transcribe 3
 Voxtral Small Transcribe 3
 Flagship transcription and diarization model with SOTA accuracy.
+Voxtral Mini TTS 3.1
+Voxtral Mini TTS 3.1
+Expressive text-to-speech with voice cloning, voice localization, 39 languages, 50+ dialects, and realtime streaming.
 Voxtral Mini TTS 3
 Voxtral Mini TTS 3
 State-of-the-art TTS with zero-shot and professional voice cloning, 35+ languages and 50+ dialects, and streaming.
