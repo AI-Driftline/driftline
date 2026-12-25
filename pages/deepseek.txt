@@ -2,6 +2,9 @@ Source: https://api-docs.deepseek.com/updates
 
 Open Markdown
 Change Log
+Date: 2026-12-25 ​
+Search API now supports image search ​
+The Search API now supports image search, powered by DeepSeek's in-house search engine: search images with text, or find similar images with a query image, optionally with a text description and a region of the image to search. Results contain images and text, and image search is billed at the same rate as text search. See the Web Search guide for details.
 Date: 2026-12-14 ​
 DeepSeek-V4.1-Flash-1214 Update ​
 DeepSeek V4.1 Flash was jointly trained on NVIDIA and Ascend 950DT GPUs and has been updated to the latest version DeepSeek-V4.1-Flash-1214. The new model is now live across Web, App & API. The API calling method and pricing remain unchanged — simply use deepseek-flash to access the latest model.
@@ -273,6 +276,8 @@ Date: 2024-05-17 ​
 deepseek-chat ​
 The deepseek-chat model has been upgraded to DeepSeek-V2-0517. The model has seen a significant improvement in following instructions, with the IFEval Benchmark Prompt-Level accuracy jumping from 63.9% to 77.6%. Additionally, on API end, we have optimized model ability to follow instruction filled in the ``system" part. This optimization has significantly elevated the user experience across a variety of tasks, including immersive translation, Retrieval-Augmented Generation (RAG), and more.
 The model's accuracy in outputting JSON format has been enhanced. In our internal test set, the JSON parsing rate increased from 78% to 85%. By introducing appropriate regular expressions, the JSON parsing rate was further improved to 97%.
+Date: 2026-12-25
+Search API now supports image search
 Date: 2026-12-14
 DeepSeek-V4.1-Flash-1214 Update
 Date: 2026-11-13
