@@ -36,6 +36,7 @@ Batch Processing
 Prompt caching
 Predicted outputs
 Priority Tier
+Rate limits
 Platform
 Regional inference
 Pricing
