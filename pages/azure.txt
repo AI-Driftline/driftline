@@ -85,7 +85,7 @@ gpt-4o-transcribe
 2025-03-20
 GA
 2027-02-26
-gpt-transcribe, gpt-live-transcribe, Azure LLM Speech 5 , MAI-Transcribe-2.5 5
+gpt-transcribe, gpt-live-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5
 gpt-4o-transcribe-diarize
 2025-10-15
 GA

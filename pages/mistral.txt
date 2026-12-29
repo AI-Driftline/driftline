@@ -36,6 +36,7 @@ Batch Processing
 Prompt caching
 Predicted outputs
 Priority Tier
+Reserved Throughput
 Rate limits
 Platform
 Regional inference
