@@ -4,20 +4,20 @@ Key Information
 Get started
 Models
 · View as Markdown
-Create API key Meet grok-4.7
-Grok 4.7
-New
-grok-4.7
-Our flagship model for code and everything else: agentic tool calling, minimal hallucinations, configurable reasoning.
+Create API key Meet Grok 5
+Grok 5
+Beta 50% off
+grok-5-beta
+SpaceX's frontier model for coding, agentic tasks, and knowledge work. Limited to selected enterprise teams during the beta.
 Context
-500k tokens
+576k tokens
 Input
-$2.00 / 1M tokens
+List price $2.00, beta price $1.00 / 1M tokens $2.00 $1.00 / 1M tokens
 Output
-$6.00 / 1M tokens
+List price $6.00, beta price $3.00 / 1M tokens $6.00 $3.00 / 1M tokens
 Reasoning
 Configurable
-View model Try in playground
+View model Pricing
 Voice API
 Real-time conversations, speech-to-text, and text-to-speech.
 STS
@@ -41,7 +41,7 @@ Video · 480p / 720p / 1080p
 Starting at $0.02 / sec
 Read docs Try in playground
 Which model should I choose?
-Your choice depends on your use case. We have dedicated models and APIs for audio, image, and video capabilities. For everything else, including code, use Grok 4.7. It is the most capable model we’ve built.
+Your choice depends on your use case. We have dedicated models and APIs for audio, image, and video capabilities. For text, reasoning, and code, use Grok 4.7 — or Grok 5 Beta if your team has beta access.
 Use case | Model
 Code | Grok 4.7
 Chat | Grok 4.7
